@@ -8,6 +8,7 @@
 * **PlantUML** は、Arnaud Roques 氏およびコミュニティのオープンソースプロジェクトです。
 * **Mermaid** は、Knut Sveidqvist 氏および Mermaid コミュニティのオープンソースプロジェクトです。
 * **draw.io** (diagrams.net) は、JGraph Ltd. の商標または登録商標です。
+* **Iconify** は、Vjacheslav Trushkin 氏および Iconify コミュニティによるオープンソースのアイコンフレームワーク・APIサービスです（取得される各アイコンデータの著作権およびライセンスは、それぞれのアイコンセット提供元に帰属します）。
 * **GitHub** は、GitHub, Inc. の商標または登録商標です。
 * **Qiita** は、Qiita株式会社の登録商標です。
 * **Zenn** は、クラスメソッド株式会社の登録商標です。
