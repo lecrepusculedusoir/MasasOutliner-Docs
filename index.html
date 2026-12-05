@@ -46,9 +46,25 @@
       auto2top: true,
       homepage: 'README.md',
       search: {
+        maxAge: 86400000,
+        paths: [
+          '/',
+          '/chapter_1',
+          '/chapter_2',
+          '/chapter_3',
+          '/chapter_4',
+          '/chapter_5',
+          '/chapter_6',
+          '/chapter_7',
+          '/chapter_8',
+          '/appendix',
+          '/eula'
+        ],
         placeholder: 'マニュアル内を検索...',
         noData: '該当する項目が見つかりませんでした',
-        depth: 3
+        depth: 6,
+        hideOtherSidebarContent: false,
+        namespace: 'masasoutliner-manual-v1'
       },
       copyCode: {
         buttonText: 'コピー',
@@ -65,14 +81,14 @@
   </script>
 
   <!-- Docsify Core -->
-  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
 
-  <!-- 検索プラグイン -->
-  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <!-- 検索プラグイン (本体と同じ v4 系を明示指定) -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
   <!-- コードコピーボタン -->
-  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
-  <!-- 画像ズーム表示 (Medium風) -->
-  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
+  <!-- 画像ズーム表示 (本体と同じ v4 系を明示指定) -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
   <!-- ページネーション (前へ/次へ) -->
   <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
   <!-- KaTeX 数式レンダリングプラグイン -->
