@@ -77,7 +77,7 @@ MasasOutliner は、アプリケーション設定やログファイル等の各
 
 ##### インストール形態別のデータ保存先フォルダ
 
-* **通常インストーラー版（EXE版）の場合**:
+* **通常版の場合**:
 
 ~~~text
 %LOCALAPPDATA%\MasasOutliner\
@@ -92,38 +92,16 @@ MasasOutliner は、アプリケーション設定やログファイル等の各
 ~~~
 
   *※ `<英数字のID>` の部分には、発行元ごとに自動生成される13文字の英数字が入ります。*  
-  *※ これは Windows 標準の「ファイルシステム仮想化（AppDataリダイレクト）」機能によるもので、アプリをアンインストールした際に設定ファイルやログ等の残骸を残さずクリーンに削除するための仕様です。*
-
+ 
 ##### 保存先フォルダ内の主なファイル・サブフォルダ
 
 | ファイル / フォルダ名 | 内容 |
 | :--- | :--- |
 | `masasoutliner.log` | トラブルシューティング・動作記録用のログファイル |
-| `config.properties` | アプリケーション基本設定・ライセンス認証情報 |
+| `config.properties` | アプリケーション基本設定 |
 | `holidays.csv` | ローカルキャッシュされた日本の国民の祝日データ |
 | `recovery\` | クラッシュリカバリ用の自動バックアップ格納フォルダ |
 | `temp_drawio\` / `temp_attachments\` | 外部ツール（draw.io や既定アプリ）連携用の一時作業フォルダ |
-
-##### Microsoft Store（MSIX）版で保存先フォルダをすばやく開く方法
-
-* **方法①：エクスプローラーから開く**
-  1. エクスプローラーのアドレスバーに `%LOCALAPPDATA%\Packages` と入力して `Enter` キーを押します。
-  2. 一覧の中から **`LeCrepusculeDuSoir.MasasOutliner_`** で始まるフォルダを開きます。
-  3. **`LocalCache` ＞ `Local` ＞ `MasasOutliner`** と順に開きます。
-
-* **方法②：PowerShell で直接開く（推奨）**  
-  Windows PowerShell を起動し、以下のコマンドをコピー＆ペーストして実行すると、実際の保存先フォルダがエクスプローラーで直接開きます。
-
-~~~powershell
-$pkg = Get-ChildItem "$env:LOCALAPPDATA\Packages" -Directory -Filter "LeCrepusculeDuSoir.MasasOutliner_*" | Select-Object -First 1
-if ($pkg) {
-    $logDir = Join-Path $pkg.FullName "LocalCache\Local\MasasOutliner"
-    Write-Host "保存先パス: $logDir"
-    explorer.exe $logDir
-} else {
-    Write-Host "MSIXのパッケージフォルダが見つかりませんでした。"
-}
-~~~
 
 ##### ログ自動ローテーション機構
 

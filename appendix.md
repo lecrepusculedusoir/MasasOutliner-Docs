@@ -3,7 +3,7 @@
 本文書および本ソフトウェアに記載されている会社名、システム名、製品名、サービス名等は、一般に各社ならびに各開発者の商標または登録商標です。本文中では、必ずしも「™」や「®」等の商標記号を明記しておりません。
 
 * **WZエディタ** は、株式会社WZソフトウェアの登録商標または商標です。
-* **Microsoft**, **Windows**, **Microsoft Store**, **PowerShell**, **Excel** は、米国 Microsoft Corporation の米国およびその他の国における商標または登録商標です。
+* **Microsoft**, **Windows**, **Microsoft Store**, **Excel** は、米国 Microsoft Corporation の米国およびその他の国における商標または登録商標です。
 * **Google**, **Google カレンダー** は、Google LLC の商標または登録商標です。
 * **PlantUML** は、Arnaud Roques 氏およびコミュニティのオープンソースプロジェクトです。
 * **Mermaid** は、Knut Sveidqvist 氏および Mermaid コミュニティのオープンソースプロジェクトです。
